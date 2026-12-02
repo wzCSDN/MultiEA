@@ -584,20 +584,17 @@ if __name__ == '__main__':
 
 
 
-    # parser.add_argument("--data_dir", type=str, default="Mydata", required=False)
-    # parser.add_argument("--file_num",type=int,default=4)
+    parser.add_argument("--data_dir", type=str, default="Mydata/DBP15K", required=False)
+    parser.add_argument("--file_num",type=int,default=4)
     parser.add_argument("--decoder", type=str, default="ManyAlign", nargs="?", help="which decoder to use: . min = 1")
     parser.add_argument("--my", type=bool, default=True)
     parser.add_argument("--IsLaBSE", type=bool, default=False)
 
     parser.add_argument("--evaluate_many", type=bool, default=False)
     parser.add_argument("--self_loops", type=bool, default=True)
-    parser.add_argument("--data_dir", type=str, default="Mydata/DWY", required=False)
-    parser.add_argument("--file_num",type=int,default=3)
+    # parser.add_argument("--data_dir", type=str, default="Mydata/DWY", required=False)
+    # parser.add_argument("--file_num",type=int,default=3)
 
-    # parser.add_argument("--data_dir", type=str, default="Mydata/Pre_data", required=False,
-    #                     help="input dataset file directory, ('data/DBP15K/zh_en', 'data/DWY100K/dbp_wd')")
-    # parser.add_argument("--decoder", type=str, default="Align", nargs="?", help="which decoder to use: . min = 1")
 
     parser.add_argument("--rate", type=float, default=0.3, help="training set rate")
     parser.add_argument("--val", type=float, default=0.0, help="valid set rate")
